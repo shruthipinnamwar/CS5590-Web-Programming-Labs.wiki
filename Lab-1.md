@@ -95,15 +95,17 @@ Data science page contains images, registration form, checkbox, switches, list, 
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/datascience3.png)
 
-![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/courses2.PNG)
-
-### Software Engineering page contains image slides for courses and radio buttons for options.
-
-![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/software.png)
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/courses4.PNG)
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/courses3.PNG)
 
-![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/courses4.PNG)
+### Software Engineering page contains image slides for courses and radio buttons for options.
+
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/courses2.PNG)
+
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/software.png)
+
+
 
 ### Visual Arts contains all heading tags, gallery slider using animation tags in CSS 
 
