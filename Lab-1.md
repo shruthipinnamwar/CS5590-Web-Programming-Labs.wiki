@@ -1,6 +1,7 @@
 <h1>Lab Assignment-1</h1>
 
-<h4>Team Details - Lab Id: 10</h4>
+<h4>Team Details
+Lab Id: 10</h4>
 <blockquote>
  <p><strong>Name: </strong> Shruthi Pinnamwar</p>
  <p><strong>Email Id: </strong>spdb6@mail.umkc.edu</p>
@@ -16,4 +17,7 @@
  <p><strong>Email Id: </strong>vkrwc@mail.umkc.edu</p>
 <p><strong>Class Id: </strong>11</p>
  </blockquote>
+
+Objective:
+
 
