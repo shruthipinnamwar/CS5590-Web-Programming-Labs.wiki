@@ -53,7 +53,7 @@ Our objective is to design a Massive Open Online Course (MOOC) Web application u
 
 ***
 ## Login & Registration Page:
-## I n this page, User can be able to login into the website by giving their credentials like username and Password and will be able to create an account.
+### In this page, User can be able to login into the website by giving their credentials like username and Password and will be able to create an account.
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/loginshot1.png)
 
@@ -61,15 +61,12 @@ Our objective is to design a Massive Open Online Course (MOOC) Web application u
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/login1.PNG)
 
-
-
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/login2.PNG)
 
-
-***
 ## Contact Page:
 
 ### The user can fill the contact Form in the contact page to reach out about the courses. Used Javscript to validate form elements too. The user cannot leave any field blank nor he can give invalid input for email etc.
+
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/contact1.PNG)
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/contact.png)
