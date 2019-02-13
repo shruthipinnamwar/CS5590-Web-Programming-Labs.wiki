@@ -38,6 +38,9 @@ Massive Open Online Course (MOOC) Web application website contains tabs for
 
 ## Home Page
 
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/menu.png)
+
+
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/Home.PNG)
 
 
@@ -85,15 +88,25 @@ Mobile development page contains basic tags of HTML, bootstrap and CSS.
 
 Data science page contains images, registration form, checkbox, switches, list, grid container.
 
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/datascience1.png)
+
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/datascience2.png)
+
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/datascience3.png)
+
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/courses2.PNG)
 
 Software Engineering page contains image slides for courses and radio buttons for options.
+
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/software.png)
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/courses3.PNG)
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/courses4.PNG)
 
 Visual Arts contains all heading tags, gallery slider using animation tags in CSS 
+
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/visual.PNG)
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/courses5.PNG)
 
