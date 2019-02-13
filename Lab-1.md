@@ -26,13 +26,13 @@ Our objective is to design a Massive Open Online Course (MOOC) Web application u
 ## Video Link : [https://youtu.be/ThK4hVuRn1s](Video)
 
 ## Description:
-Massive Open Online Course (MOOC) Web application website contains tabs for
-1. Home Page
-2. Login & Registration Page
-3. Professors
-4. Course Details
-5. Order Details
-6. Contact Page
+### Massive Open Online Course (MOOC) Web application website contains tabs for
+### 1. Home Page
+### 2. Login & Registration Page
+### 3. Professors
+### 4. Course Details
+### 5. Order Details
+### 6. Contact Page
 
 ***
 
@@ -53,7 +53,7 @@ Massive Open Online Course (MOOC) Web application website contains tabs for
 
 ***
 ## Login & Registration Page:
-In this page, User can be able to login into the website by giving their credentials like username and Password and will be able to create an account.
+## I n this page, User can be able to login into the website by giving their credentials like username and Password and will be able to create an account.
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/login1.PNG)
 
@@ -75,14 +75,14 @@ In this page, User can be able to login into the website by giving their credent
 ***
 ## Professors Page:
 
-We used HTML tags like list, section, div, span and basic elements. Bootstrap elements like grid container and CSS elements like hover.
+### We used HTML tags like list, section, div, span and basic elements. Bootstrap elements like grid container and CSS elements like hover.
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/professors1.PNG)
 
 ***
 ## Course Details:
 
-Mobile development page contains basic tags of HTML, bootstrap and CSS. 
+ ### Mobile development page contains basic tags of HTML, bootstrap and CSS. 
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/courses1.PNG)
 
@@ -96,7 +96,7 @@ Data science page contains images, registration form, checkbox, switches, list, 
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/courses2.PNG)
 
-Software Engineering page contains image slides for courses and radio buttons for options.
+### Software Engineering page contains image slides for courses and radio buttons for options.
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/software.png)
 
@@ -104,7 +104,7 @@ Software Engineering page contains image slides for courses and radio buttons fo
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/courses4.PNG)
 
-Visual Arts contains all heading tags, gallery slider using animation tags in CSS 
+### Visual Arts contains all heading tags, gallery slider using animation tags in CSS 
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/visual.PNG)
 
@@ -113,7 +113,7 @@ Visual Arts contains all heading tags, gallery slider using animation tags in CS
 ***
 ## Order Details:
 
-Orders page contains student recent orders using span and div elements in HTML and used navigation elements using jquery and old orders.
+### Orders page contains student recent orders using span and div elements in HTML and used navigation elements using jquery and old orders.
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/order1.PNG)
 
