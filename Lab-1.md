@@ -65,6 +65,7 @@ Our objective is to design a Massive Open Online Course (MOOC) Web application u
 ***
 ## Contact Page:
 
+### The user can fill the contact Form in the contact page to reach out about the courses. Used Javscript to validate form elements too. The user cannot leave any field blank nor he can give invalid input for email etc.
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/contact1.PNG)
 
 
