@@ -21,6 +21,8 @@ Lab Id: 10</h4>
 ## Objective:
 Our objective is to design a Massive Open Online Course (MOOC) Web application using HTML, CSS, JavaScript, jQuery, AJAX, Bootstrap.
 
+## Video Link : [https://youtu.be/ThK4hVuRn1s](Video)
+
 ## Description:
 Our website contains
 1. Home Page
@@ -99,6 +101,9 @@ Orders page contains student recent orders using span and div elements in HTML a
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/order1.PNG)
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab1/Documentation/order2.PNG)
+
+## References : https://www.w3schools.com, https://developer.mozilla.org/en-US/, Bootstrap Template : https://colorlib.com/wp/template/medino/
+
 
 
 
