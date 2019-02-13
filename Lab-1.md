@@ -24,7 +24,7 @@ Our objective is to design a Massive Open Online Course (MOOC) Web application u
 ## Video Link : [https://youtu.be/ThK4hVuRn1s](Video)
 
 ## Description:
-Our website contains
+Massive Open Online Course (MOOC) Web application website contains tabs for
 1. Home Page
 2. Login & Registration Page
 3. Professors
