@@ -19,7 +19,7 @@ Lab Id: 10</h4>
  </blockquote>
 
 ## Objective:
-Our objective is to design a Massive Open Online Course (MOOC) Web application using HTML, CSS, JavaScript, jQuery, AJAX, Bootstrap.
+Our objective is to design a Massive Open Online Course (MOOC) Web application using HTML, CSS, JavaScript, jQuery, AJAX, Bootstrap concepts taught in class.
 
 ## Video Link : [https://youtu.be/ThK4hVuRn1s](Video)
 
