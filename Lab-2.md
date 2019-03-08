@@ -12,14 +12,18 @@
 
 ## Output Snapshots
 
+### UI Display
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture12.PNG)
-
+### Select Mode
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture13.PNG)
 
+### Classic
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture14.PNG)
 
+### Obstacles
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture15.PNG)
 
+### Developer Tools
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture16.PNG)
 
 ***
