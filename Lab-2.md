@@ -33,3 +33,8 @@ Google Knowledge Search Api: Created an account and got the key
 
 ***
 
+References:
+
+https://daniel-projects.firebaseapp.com/games
+https://github.com/serkanyersen/snake
+https://github.com/SamirHodzic/ngx-snake
