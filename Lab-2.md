@@ -5,6 +5,7 @@
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture9.PNG)
 
+### app.component.html
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture10.PNG)
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture11.PNG)
