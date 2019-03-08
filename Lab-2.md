@@ -1,6 +1,8 @@
 # Lab 2
 # Task 1
 ***
+### Folder Structure in angular App and Package.json file
+
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture9.PNG)
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture10.PNG)
@@ -22,10 +24,10 @@
 ***
 # Task 2
 
-# References : https://developers.google.com/knowledge-graph/
+### References : https://developers.google.com/knowledge-graph/
 Google Knowledge Search Api: Created an account and got the key
 ![https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture1.PNG](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture1.PNG)
-# Folder Structure in angular App and Package.json file
+### Folder Structure in angular App and Package.json file
 ![https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture2.PNG](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture2.PNG)
 
 ## app.component.ts where I have created a request for API and getting the data. I have then appended the data to an element in the app.component.html file
