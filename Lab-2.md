@@ -1,13 +1,27 @@
 # Lab 2
 # Task 1
 ***
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture9.PNG)
+
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture10.PNG)
+
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture11.PNG)
+
+## Output Snapshots
+
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture12.PNG)
+
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture13.PNG)
+
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture14.PNG)
+
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture15.PNG)
+
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture16.PNG)
 
 ***
 # Task 2
 
-# Video Link : [https://youtu.be/12NpkTJhHQk](https://youtu.be/12NpkTJhHQk)
-# github link for source code :
-### [https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/tree/master/Lab%202/Source/Task2/googleKnowledgeSearchApi](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/tree/master/Lab%202/Source/Task2/googleKnowledgeSearchApi)
 # References : https://developers.google.com/knowledge-graph/
 Google Knowledge Search Api: Created an account and got the key
 ![https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture1.PNG](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture1.PNG)
@@ -29,12 +43,15 @@ Google Knowledge Search Api: Created an account and got the key
 ![https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture7.PNG](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture7.PNG)
 ![https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture8.PNG](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab%202/Documentation/Capture8.PNG)
 
-
-
 ***
+### Video Link : [https://youtu.be/12NpkTJhHQk](https://youtu.be/12NpkTJhHQk)
+### github link for source code :
+[https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/tree/master/Lab%202/Source/Task2/googleKnowledgeSearchApi](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/tree/master/Lab%202/Source/Task2/googleKnowledgeSearchApi)
 
 References:
 
 https://daniel-projects.firebaseapp.com/games
+
 https://github.com/serkanyersen/snake
+
 https://github.com/SamirHodzic/ngx-snake
