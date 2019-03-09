@@ -52,6 +52,8 @@ Google Knowledge Search Api: Created an account and got the key
 
 ***
 ### Video Link : [https://youtu.be/12NpkTJhHQk](https://youtu.be/12NpkTJhHQk)
+[https://youtu.be/DP1dQ8pOx_c](https://youtu.be/DP1dQ8pOx_c)
+
 ### github link for source code :
 [https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/tree/master/Lab%202/Source/Task2/googleKnowledgeSearchApi](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/tree/master/Lab%202/Source/Task2/googleKnowledgeSearchApi)
 
