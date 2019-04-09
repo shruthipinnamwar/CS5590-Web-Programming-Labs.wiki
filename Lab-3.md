@@ -39,17 +39,17 @@ This task is to authenticate using Firebase database and Google Sign in.
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture1.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture2.png)
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture3.png)
-activity_main.xml
+### activity_main.xml
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture4.png)
-Below is the java code for Login activity
+### Below is the java code for Login activity
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture5.png)
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture6.png)
-androidmanifest.xml
+### androidmanifest.xml
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture7.png)
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture8.png)
-activity_signup.xml
+### activity_signup.xml
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture9.png)
-activity_reset_password.xml
+### activity_reset_password.xml
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture10.png)
 
 
