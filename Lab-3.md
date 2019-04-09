@@ -25,9 +25,11 @@ Lab Id: 10</h4>
 
 ## Video Link :
 Task-1 
+
 Task-2 [https://youtu.be/ZKBMq6Znxfw](Video)
 
 Task-2
+This task is to authenticate using Firebase database and Google Sign in.
 
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture1.PNG)
