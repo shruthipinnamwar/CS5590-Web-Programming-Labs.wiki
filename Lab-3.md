@@ -27,18 +27,19 @@ Lab Id: 10</h4>
 Task-1 
 Task-2 [https://youtu.be/ZKBMq6Znxfw](Video)
 
+Task-2
+
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture.PNG)
 ![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture1.PNG)
-![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture2.PNG)
-![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture3.PNG)
-![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture4.PNG)
-![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture5.PNG)
-![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture6.PNG)
-![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture7.PNG)
-![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture8.PNG)
-![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture9.PNG)
-![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture10.PNG)
-
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture2.png)
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture3.png)
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture4.png)
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture5.png)
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture6.png)
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture7.png)
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture8.png)
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture9.png)
+![](https://github.com/shruthipinnamwar/CS5590-Web-Programming-Labs/blob/master/Lab-3/Documentation/Capture10.png)
 
 
 
